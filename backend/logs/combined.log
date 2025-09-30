@@ -1,0 +1,535 @@
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-12T18:25:11.382Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-12T18:25:11.384Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-12T18:25:11.384Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-12T18:25:11.384Z"}
+{"level":"warn","message":"Redis connection failed: Cannot read properties of undefined (reading 'error')","service":"acko-mer-ai","stack":"TypeError: Cannot read properties of undefined (reading 'error')\n    at RedisService.connect (/Users/devrev/Desktop/Chat transcriber/acko-mer-ai/backend/services/redisService.js:40:14)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2025-09-12T18:25:11.388Z"}
+{"level":"warn","message":"Continuing without Redis (caching disabled)","service":"acko-mer-ai","timestamp":"2025-09-12T18:25:11.388Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-12T18:25:11.399Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-12T18:28:11.039Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-12T18:28:11.041Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-12T18:28:11.041Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-12T18:28:11.041Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-12T18:28:11.049Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-12T18:30:03.615Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-12T18:30:03.617Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-12T18:30:03.617Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-12T18:30:03.617Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-12T18:30:03.912Z"}
+{"level":"error","message":"MongoDB connection error: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/","reason":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{},"setName":"atlas-m2iwgt-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"service":"acko-mer-ai","stack":"MongooseServerSelectionError: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/\n    at _handleConnectionErrors (/Users/devrev/Desktop/Chat transcriber/acko-mer-ai/backend/node_modules/mongoose/lib/connection.js:816:11)\n    at NativeConnection.openUri (/Users/devrev/Desktop/Chat transcriber/acko-mer-ai/backend/node_modules/mongoose/lib/connection.js:791:11)","timestamp":"2025-09-12T18:30:33.793Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-12T18:36:06.875Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-12T18:36:06.878Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-12T18:36:06.878Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-12T18:36:06.878Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-12T18:36:07.455Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-12T18:36:08.155Z"}
+{"level":"info","message":"GET /manifest.json - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:37:00.043Z"}
+{"level":"info","message":"GET /favicon.ico - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:37:00.047Z"}
+{"level":"info","message":"GET /manifest.json - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:38:45.713Z"}
+{"level":"info","message":"GET /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:40:58.200Z"}
+{"level":"info","message":"GET /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:40:58.323Z"}
+{"level":"info","message":"GET /manifest.json - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:40:58.411Z"}
+{"level":"info","message":"GET /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:42:25.042Z"}
+{"level":"info","message":"GET /manifest.json - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:42:25.079Z"}
+{"level":"info","message":"GET /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:42:25.161Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:42:47.750Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:42:49.217Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:42:49.851Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:42:54.533Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:42:54.945Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:42:55.108Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:42:55.284Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:42:55.455Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:42:55.666Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:42:55.840Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:42:56.023Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:50:18.599Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:50:19.288Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:50:19.697Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:50:20.110Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:50:20.577Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:50:21.484Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:50:42.625Z"}
+{"level":"info","message":"GET /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:50:43.132Z"}
+{"level":"info","message":"GET /manifest.json - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:50:43.156Z"}
+{"level":"info","message":"GET /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:50:43.260Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:50:59.319Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:02.251Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:03.669Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:04.020Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:04.237Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:04.426Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:04.710Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:04.919Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:05.119Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:05.317Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:05.560Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:05.760Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:05.967Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:06.175Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:06.412Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:07.608Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:08.177Z"}
+{"level":"info","message":"GET /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:09.857Z"}
+{"level":"info","message":"GET /manifest.json - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:09.873Z"}
+{"level":"info","message":"GET /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:09.975Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:13.241Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:13.870Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:14.302Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:14.486Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:20.335Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:20.968Z"}
+{"level":"info","message":"GET /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:31.211Z"}
+{"level":"info","message":"GET /manifest.json - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:31.212Z"}
+{"level":"info","message":"GET /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:31.327Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:35.512Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:39.095Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:40.252Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:40.628Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:41.072Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:41.423Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:51:41.777Z"}
+{"level":"info","message":"GET /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:53:17.985Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:53:21.050Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:53:21.904Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:53:35.176Z"}
+{"level":"info","message":"GET /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:53:35.586Z"}
+{"level":"info","message":"GET /manifest.json - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:53:35.606Z"}
+{"level":"info","message":"GET /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:53:35.694Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:53:47.271Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:53:47.835Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:53:48.057Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:53:48.224Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:54:35.626Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:54:41.408Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T18:54:46.535Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-12T19:00:12.219Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-12T19:00:12.222Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-12T19:00:12.222Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-12T19:00:12.222Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-12T19:00:13.399Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-12T19:00:13.446Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T19:00:39.439Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T19:00:40.642Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T19:00:41.289Z"}
+{"level":"info","message":"GET /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T19:09:50.921Z"}
+{"level":"info","message":"GET /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T19:12:26.018Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-12T19:13:59.094Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-12T19:13:59.095Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-12T19:13:59.095Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-12T19:13:59.096Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-12T19:13:59.355Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-12T19:14:00.109Z"}
+{"level":"info","message":"POST /api/sessions - ::ffff:127.0.0.1","service":"acko-mer-ai","timestamp":"2025-09-12T19:14:21.577Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-12T19:21:21.930Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-12T19:21:21.932Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-12T19:21:21.932Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-12T19:21:21.932Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-12T19:21:22.332Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-12T19:21:22.919Z"}
+{"level":"info","message":"GET /health - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:21:30.663Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:21:40.273Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:23:40.527Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-12T19:24:26.134Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-12T19:24:26.136Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-12T19:24:26.136Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-12T19:24:26.137Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-12T19:24:26.384Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-12T19:24:27.013Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:24:34.806Z"}
+{"level":"info","message":"GET /manifest.json - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:24:34.828Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:24:34.963Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:26:33.121Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:28:11.250Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:28:36.603Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-12T19:29:06.464Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-12T19:29:06.465Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-12T19:29:06.465Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-12T19:29:06.465Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-12T19:29:06.708Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-12T19:29:07.549Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:29:14.449Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:30:08.820Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:30:40.148Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:30:53.180Z"}
+{"level":"info","message":"PATCH /api/sessions/68c474c0a4c6bc5c1ba35529/end - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:31:09.116Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:32:17.183Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:32:24.060Z"}
+{"level":"info","message":"PATCH /api/sessions/68c47541a4c6bc5c1ba35531/end - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:32:35.866Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-12T19:36:30.977Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-12T19:36:30.979Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-12T19:36:30.979Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-12T19:36:30.979Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-12T19:36:31.401Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-12T19:36:31.878Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:36:44.690Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:37:00.819Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-12T19:38:52.818Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-12T19:38:52.819Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-12T19:38:52.819Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-12T19:38:52.820Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-12T19:38:53.027Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-12T19:38:53.654Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:39:02.642Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:39:30.986Z"}
+{"level":"info","message":"PATCH /api/sessions/68c4764ca1018d1402830597/end - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:39:55.959Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:40:11.302Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:40:24.525Z"}
+{"level":"info","message":"PATCH /api/sessions/68c4771b3fb5adcf517d489e/end - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:41:12.121Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:41:56.111Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:42:05.173Z"}
+{"level":"info","message":"PATCH /api/sessions/68c477843fb5adcf517d48a6/end - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:43:29.652Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-12T19:46:47.285Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-12T19:46:47.287Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-12T19:46:47.287Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-12T19:46:47.287Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-12T19:46:47.527Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-12T19:46:48.181Z"}
+{"level":"info","message":"GET /health - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:46:56.928Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:47:34.237Z"}
+{"level":"info","message":"GET /manifest.json - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:47:34.261Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:47:34.369Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:47:41.815Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:47:48.902Z"}
+{"level":"info","message":"PATCH /api/sessions/68c478dd9893d8a7066916fa/end - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:48:38.408Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-12T19:54:50.222Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-12T19:54:50.223Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-12T19:54:50.224Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-12T19:54:50.224Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-12T19:54:50.468Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-12T19:54:51.086Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:55:01.490Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:55:08.282Z"}
+{"level":"info","message":"PATCH /api/sessions/68c47a95c617c2eabe4139be/end - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T19:57:13.125Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-12T21:53:22.845Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-12T21:53:22.847Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-12T21:53:22.847Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-12T21:53:22.847Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-12T21:53:23.031Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-12T21:53:23.842Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T21:54:05.767Z"}
+{"level":"info","message":"GET /manifest.json - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T21:54:05.771Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T21:54:06.180Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T21:54:06.743Z"}
+{"level":"info","message":"GET /manifest.json - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T21:54:06.763Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T21:54:06.866Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T21:55:13.070Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T21:55:44.548Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T21:57:27.777Z"}
+{"level":"info","message":"PATCH /api/sessions/68c496c1870cdfe2a2689adc/end - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T21:57:47.015Z"}
+{"level":"info","message":"PATCH /api/sessions/68c496c1870cdfe2a2689adc/end - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T21:57:50.367Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-12T21:59:16.245Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-12T21:59:16.247Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-12T21:59:16.247Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-12T21:59:16.247Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-12T21:59:16.463Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-12T21:59:17.073Z"}
+{"level":"info","message":"PATCH /api/sessions/68c496c1870cdfe2a2689adc/end - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T21:59:25.237Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T21:59:29.791Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T21:59:45.691Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T22:00:03.315Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-12T22:00:10.838Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-13T06:59:31.139Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-13T06:59:31.141Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-13T06:59:31.141Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-13T06:59:31.141Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-13T06:59:33.616Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-13T06:59:33.815Z"}
+{"level":"info","message":"GET /health - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T06:59:56.220Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-13T07:21:20.312Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-13T07:21:20.314Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-13T07:21:20.314Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-13T07:21:20.314Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-13T07:21:53.193Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:22:19.724Z"}
+{"level":"info","message":"GET /manifest.json - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:22:19.728Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:22:27.130Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:22:29.734Z"}
+{"level":"error","message":"MongoDB connection error: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/","reason":{"commonWireVersion":0,"compatible":true,"heartbeatFrequencyMS":10000,"localThresholdMS":15,"logicalSessionTimeoutMinutes":null,"maxElectionId":null,"maxSetVersion":null,"servers":{},"setName":"atlas-m2iwgt-shard-0","stale":false,"type":"ReplicaSetNoPrimary"},"service":"acko-mer-ai","stack":"MongooseServerSelectionError: Could not connect to any servers in your MongoDB Atlas cluster. One common reason is that you're trying to access the database from an IP that isn't whitelisted. Make sure your current IP address is on your Atlas cluster's IP whitelist: https://www.mongodb.com/docs/atlas/security-whitelist/\n    at _handleConnectionErrors (/Users/devrev/Desktop/Chat transcriber/acko-mer-ai/backend/node_modules/mongoose/lib/connection.js:816:11)\n    at NativeConnection.openUri (/Users/devrev/Desktop/Chat transcriber/acko-mer-ai/backend/node_modules/mongoose/lib/connection.js:791:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)","timestamp":"2025-09-13T07:22:36.901Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-13T07:22:56.840Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-13T07:22:56.841Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-13T07:22:56.841Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-13T07:22:56.841Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-13T07:23:23.653Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-13T07:23:23.654Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-13T07:23:23.655Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-13T07:23:23.655Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-13T07:23:44.114Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:25:45.299Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-13T07:25:58.834Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:26:14.275Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:27:36.136Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-13T07:30:13.645Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-13T07:30:13.646Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-13T07:30:13.647Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-13T07:30:13.647Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-13T07:30:14.985Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-13T07:30:15.126Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:30:24.741Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:30:33.366Z"}
+{"level":"info","message":"PATCH /api/sessions/68c51d907a8815314d53a04c/end - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:34:03.125Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:34:13.732Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:34:18.681Z"}
+{"level":"info","message":"User connected: fpzR4PXFW1XlFwusAAAC","service":"acko-mer-ai","timestamp":"2025-09-13T07:36:25.864Z"}
+{"level":"info","message":"User fpzR4PXFW1XlFwusAAAC joined session 68c51e757a8815314d53a054","service":"acko-mer-ai","timestamp":"2025-09-13T07:36:25.868Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-13T07:38:55.097Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-13T07:38:55.099Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-13T07:38:55.099Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-13T07:38:55.099Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-13T07:38:55.344Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-13T07:38:56.294Z"}
+{"level":"info","message":"Client connected: ETkru0npiUjAjlIQAAAB","service":"acko-mer-ai","timestamp":"2025-09-13T07:38:58.850Z"}
+{"level":"info","message":"User connected: ETkru0npiUjAjlIQAAAB","service":"acko-mer-ai","timestamp":"2025-09-13T07:38:58.851Z"}
+{"level":"info","message":"GET /health - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:39:28.221Z"}
+{"level":"info","message":"PATCH /api/sessions/68c51e757a8815314d53a054/end - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:40:07.324Z"}
+{"level":"info","message":"Client disconnected: ETkru0npiUjAjlIQAAAB","service":"acko-mer-ai","timestamp":"2025-09-13T07:40:07.514Z"}
+{"level":"info","message":"User disconnected: ETkru0npiUjAjlIQAAAB","service":"acko-mer-ai","timestamp":"2025-09-13T07:40:07.514Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:40:24.229Z"}
+{"level":"info","message":"Client connected: QL0MuiRosxDRoJXNAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T07:40:24.319Z"}
+{"level":"info","message":"User connected: QL0MuiRosxDRoJXNAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T07:40:24.319Z"}
+{"level":"info","message":"Client QL0MuiRosxDRoJXNAAAD joined session room: 68c51fe87bf0b1dcf3b0d30c","service":"acko-mer-ai","timestamp":"2025-09-13T07:40:24.322Z"}
+{"level":"info","message":"User QL0MuiRosxDRoJXNAAAD joined session 68c51fe87bf0b1dcf3b0d30c","service":"acko-mer-ai","timestamp":"2025-09-13T07:40:24.323Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:40:37.878Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:41:01.749Z"}
+{"level":"info","message":"PUT /api/transcribe/trans_1757749261819_wb77miif4 - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:42:55.050Z"}
+{"level":"info","message":"PATCH /api/sessions/68c51fe87bf0b1dcf3b0d30c/end - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:43:50.576Z"}
+{"level":"info","message":"Client disconnected: QL0MuiRosxDRoJXNAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T07:43:50.966Z"}
+{"level":"info","message":"User disconnected: QL0MuiRosxDRoJXNAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T07:43:50.966Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-13T07:47:57.922Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-13T07:47:57.923Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-13T07:47:57.924Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-13T07:47:57.924Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-13T07:47:58.385Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-13T07:47:58.821Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:28.758Z"}
+{"level":"info","message":"GET /manifest.json - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:28.800Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:28.903Z"}
+{"level":"info","message":"GET /health - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:29.963Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:42.053Z"}
+{"level":"info","message":"Client connected: xdQp3sRMvlnBIqw9AAAB","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:42.152Z"}
+{"level":"info","message":"User connected: xdQp3sRMvlnBIqw9AAAB","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:42.153Z"}
+{"level":"info","message":"Client xdQp3sRMvlnBIqw9AAAB joined session room: 68c521dabb1edb822f9b8112","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:42.158Z"}
+{"level":"info","message":"User xdQp3sRMvlnBIqw9AAAB joined session 68c521dabb1edb822f9b8112","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:42.158Z"}
+{"level":"info","message":"Client disconnected: xdQp3sRMvlnBIqw9AAAB","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:45.863Z"}
+{"level":"info","message":"User disconnected: xdQp3sRMvlnBIqw9AAAB","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:45.863Z"}
+{"level":"info","message":"Client connected: xR3I7EVkHnhMpUrAAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:45.866Z"}
+{"level":"info","message":"User connected: xR3I7EVkHnhMpUrAAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:45.867Z"}
+{"level":"info","message":"Client xR3I7EVkHnhMpUrAAAAD joined session room: 68c521dabb1edb822f9b8112","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:45.874Z"}
+{"level":"info","message":"User xR3I7EVkHnhMpUrAAAAD joined session 68c521dabb1edb822f9b8112","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:45.874Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:47.895Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:48.909Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:49.937Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:50.948Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:51.974Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:52.814Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:52.816Z"}
+{"level":"info","message":"Client disconnected: xR3I7EVkHnhMpUrAAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:52.975Z"}
+{"level":"info","message":"User disconnected: xR3I7EVkHnhMpUrAAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:52.976Z"}
+{"level":"info","message":"Client connected: V16HXBZXP8MwPW8nAAAF","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:52.984Z"}
+{"level":"info","message":"User connected: V16HXBZXP8MwPW8nAAAF","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:52.984Z"}
+{"level":"info","message":"Client V16HXBZXP8MwPW8nAAAF joined session room: 68c521dabb1edb822f9b8112","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:52.986Z"}
+{"level":"info","message":"User V16HXBZXP8MwPW8nAAAF joined session 68c521dabb1edb822f9b8112","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:52.987Z"}
+{"level":"info","message":"Client disconnected: V16HXBZXP8MwPW8nAAAF","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:59.423Z"}
+{"level":"info","message":"User disconnected: V16HXBZXP8MwPW8nAAAF","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:59.423Z"}
+{"level":"info","message":"Client connected: 5aKR6usPiMCc3LULAAAH","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:59.427Z"}
+{"level":"info","message":"User connected: 5aKR6usPiMCc3LULAAAH","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:59.427Z"}
+{"level":"info","message":"Client 5aKR6usPiMCc3LULAAAH joined session room: 68c521dabb1edb822f9b8112","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:59.430Z"}
+{"level":"info","message":"User 5aKR6usPiMCc3LULAAAH joined session 68c521dabb1edb822f9b8112","service":"acko-mer-ai","timestamp":"2025-09-13T07:48:59.431Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:01.452Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:02.477Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:03.494Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:04.512Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:05.529Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:06.553Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:07.567Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:08.590Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:09.606Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:10.630Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:11.653Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:12.674Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:13.689Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:14.712Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:15.732Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:16.756Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:17.801Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:18.792Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:19.810Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:20.826Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:21.852Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:22.872Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:23.890Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:24.916Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:25.935Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:26.864Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:26.866Z"}
+{"level":"info","message":"Client disconnected: 5aKR6usPiMCc3LULAAAH","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:27.022Z"}
+{"level":"info","message":"User disconnected: 5aKR6usPiMCc3LULAAAH","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:27.022Z"}
+{"level":"info","message":"Client connected: I_WMyDb_T1hhH3SfAAAJ","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:27.036Z"}
+{"level":"info","message":"User connected: I_WMyDb_T1hhH3SfAAAJ","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:27.036Z"}
+{"level":"info","message":"Client I_WMyDb_T1hhH3SfAAAJ joined session room: 68c521dabb1edb822f9b8112","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:27.039Z"}
+{"level":"info","message":"User I_WMyDb_T1hhH3SfAAAJ joined session 68c521dabb1edb822f9b8112","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:27.039Z"}
+{"level":"info","message":"POST /api/sessions/68c521dabb1edb822f9b8112/summary - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:33.632Z"}
+{"level":"info","message":"POST /api/sessions/68c521dabb1edb822f9b8112/questions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T07:49:36.215Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-13T10:00:15.274Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-13T10:00:15.275Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-13T10:00:15.275Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-13T10:00:15.275Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-13T10:00:15.806Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-13T10:00:16.178Z"}
+{"level":"info","message":"Client connected: v5sY_x3vEHib5198AAAB","service":"acko-mer-ai","timestamp":"2025-09-13T10:00:17.140Z"}
+{"level":"info","message":"User connected: v5sY_x3vEHib5198AAAB","service":"acko-mer-ai","timestamp":"2025-09-13T10:00:17.141Z"}
+{"level":"info","message":"Client disconnected: v5sY_x3vEHib5198AAAB","service":"acko-mer-ai","timestamp":"2025-09-13T10:00:45.668Z"}
+{"level":"info","message":"User disconnected: v5sY_x3vEHib5198AAAB","service":"acko-mer-ai","timestamp":"2025-09-13T10:00:45.669Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:00:45.964Z"}
+{"level":"info","message":"GET /manifest.json - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:00:45.969Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:00:46.120Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:26.377Z"}
+{"level":"info","message":"Client connected: 2QOTlQETzMcuegoaAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:26.489Z"}
+{"level":"info","message":"User connected: 2QOTlQETzMcuegoaAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:26.489Z"}
+{"level":"info","message":"Client 2QOTlQETzMcuegoaAAAD joined session room: 68c54132a0bc42d4ebcac6be","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:26.493Z"}
+{"level":"info","message":"User 2QOTlQETzMcuegoaAAAD joined session 68c54132a0bc42d4ebcac6be","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:26.493Z"}
+{"level":"info","message":"Client disconnected: 2QOTlQETzMcuegoaAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:33.397Z"}
+{"level":"info","message":"User disconnected: 2QOTlQETzMcuegoaAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:33.397Z"}
+{"level":"info","message":"Client connected: Ax5th68IwzAHdWXQAAAF","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:33.407Z"}
+{"level":"info","message":"User connected: Ax5th68IwzAHdWXQAAAF","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:33.407Z"}
+{"level":"info","message":"Client Ax5th68IwzAHdWXQAAAF joined session room: 68c54132a0bc42d4ebcac6be","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:33.411Z"}
+{"level":"info","message":"User Ax5th68IwzAHdWXQAAAF joined session 68c54132a0bc42d4ebcac6be","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:33.413Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:35.432Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:36.448Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:37.468Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:38.491Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:39.514Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:40.533Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:41.551Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:42.587Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:43.588Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:44.612Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:45.628Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:46.649Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:47.678Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:48.689Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:49.713Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:50.730Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:51.753Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:52.120Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:52.122Z"}
+{"level":"info","message":"Client disconnected: Ax5th68IwzAHdWXQAAAF","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:52.279Z"}
+{"level":"info","message":"User disconnected: Ax5th68IwzAHdWXQAAAF","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:52.279Z"}
+{"level":"info","message":"Client connected: YrZKL6wcDZn6BjLLAAAH","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:52.289Z"}
+{"level":"info","message":"User connected: YrZKL6wcDZn6BjLLAAAH","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:52.290Z"}
+{"level":"info","message":"Client YrZKL6wcDZn6BjLLAAAH joined session room: 68c54132a0bc42d4ebcac6be","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:52.292Z"}
+{"level":"info","message":"User YrZKL6wcDZn6BjLLAAAH joined session 68c54132a0bc42d4ebcac6be","service":"acko-mer-ai","timestamp":"2025-09-13T10:02:52.293Z"}
+{"level":"info","message":"PUT /api/transcribe/trans_1757757772190_diqsi0bjq - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:03:13.240Z"}
+{"level":"info","message":"POST /api/sessions/68c54132a0bc42d4ebcac6be/questions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:03:16.348Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-13T10:41:53.033Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-13T10:41:53.035Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-13T10:41:53.035Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-13T10:41:53.035Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-13T10:41:54.042Z"}
+{"level":"info","message":"Client connected: F3Pt7eFnnWBu7t0WAAAB","service":"acko-mer-ai","timestamp":"2025-09-13T10:41:54.825Z"}
+{"level":"info","message":"User connected: F3Pt7eFnnWBu7t0WAAAB","service":"acko-mer-ai","timestamp":"2025-09-13T10:41:54.825Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-13T10:41:56.541Z"}
+{"level":"info","message":"Client disconnected: F3Pt7eFnnWBu7t0WAAAB","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:08.235Z"}
+{"level":"info","message":"User disconnected: F3Pt7eFnnWBu7t0WAAAB","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:08.236Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:08.646Z"}
+{"level":"info","message":"GET /manifest.json - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:08.676Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:08.813Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:19.646Z"}
+{"level":"info","message":"Client connected: 7g4aeKVPreIn_pWjAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:19.760Z"}
+{"level":"info","message":"User connected: 7g4aeKVPreIn_pWjAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:19.760Z"}
+{"level":"info","message":"Client 7g4aeKVPreIn_pWjAAAD joined session room: 68c54a8bd7a0f9ce430f7633","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:19.768Z"}
+{"level":"info","message":"User 7g4aeKVPreIn_pWjAAAD joined session 68c54a8bd7a0f9ce430f7633","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:19.769Z"}
+{"level":"info","message":"Client disconnected: 7g4aeKVPreIn_pWjAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:28.666Z"}
+{"level":"info","message":"User disconnected: 7g4aeKVPreIn_pWjAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:28.666Z"}
+{"level":"info","message":"Client connected: 15sMPyiGhqIRIKRHAAAF","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:28.670Z"}
+{"level":"info","message":"User connected: 15sMPyiGhqIRIKRHAAAF","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:28.670Z"}
+{"level":"info","message":"Client 15sMPyiGhqIRIKRHAAAF joined session room: 68c54a8bd7a0f9ce430f7633","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:28.697Z"}
+{"level":"info","message":"User 15sMPyiGhqIRIKRHAAAF joined session 68c54a8bd7a0f9ce430f7633","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:28.698Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:30.694Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:31.711Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:32.735Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:33.757Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:34.778Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:35.792Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:36.813Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:37.351Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:37.355Z"}
+{"level":"info","message":"Client disconnected: 15sMPyiGhqIRIKRHAAAF","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:37.557Z"}
+{"level":"info","message":"User disconnected: 15sMPyiGhqIRIKRHAAAF","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:37.557Z"}
+{"level":"info","message":"Client connected: CPohgg4cTC0JC09tAAAH","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:37.567Z"}
+{"level":"info","message":"User connected: CPohgg4cTC0JC09tAAAH","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:37.567Z"}
+{"level":"info","message":"Client CPohgg4cTC0JC09tAAAH joined session room: 68c54a8bd7a0f9ce430f7633","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:37.570Z"}
+{"level":"info","message":"User CPohgg4cTC0JC09tAAAH joined session 68c54a8bd7a0f9ce430f7633","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:37.571Z"}
+{"level":"info","message":"POST /api/sessions/68c54a8bd7a0f9ce430f7633/questions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:42:42.104Z"}
+{"level":"info","message":"PATCH /api/sessions/68c54a8bd7a0f9ce430f7633/end - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:43:15.513Z"}
+{"level":"info","message":"Client disconnected: CPohgg4cTC0JC09tAAAH","service":"acko-mer-ai","timestamp":"2025-09-13T10:43:15.705Z"}
+{"level":"info","message":"User disconnected: CPohgg4cTC0JC09tAAAH","service":"acko-mer-ai","timestamp":"2025-09-13T10:43:15.705Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-13T10:43:38.857Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-13T10:43:38.860Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-13T10:43:38.860Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-13T10:43:38.860Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-13T10:43:39.081Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-13T10:43:39.963Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:43:40.979Z"}
+{"level":"info","message":"GET /manifest.json - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:43:40.983Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:43:41.113Z"}
+{"level":"info","message":"POST /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:10.225Z"}
+{"level":"info","message":"Client connected: 3mBUzshhi1Fs71lqAAAB","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:10.326Z"}
+{"level":"info","message":"User connected: 3mBUzshhi1Fs71lqAAAB","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:10.326Z"}
+{"level":"info","message":"Client 3mBUzshhi1Fs71lqAAAB joined session room: 68c54afaf5fc63fd812f4dcf","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:10.331Z"}
+{"level":"info","message":"User 3mBUzshhi1Fs71lqAAAB joined session 68c54afaf5fc63fd812f4dcf","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:10.332Z"}
+{"level":"info","message":"Client disconnected: 3mBUzshhi1Fs71lqAAAB","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:13.968Z"}
+{"level":"info","message":"User disconnected: 3mBUzshhi1Fs71lqAAAB","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:13.969Z"}
+{"level":"info","message":"Client connected: hTgPP3ADsSf-tKJSAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:13.974Z"}
+{"level":"info","message":"User connected: hTgPP3ADsSf-tKJSAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:13.974Z"}
+{"level":"info","message":"Client hTgPP3ADsSf-tKJSAAAD joined session room: 68c54afaf5fc63fd812f4dcf","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:13.976Z"}
+{"level":"info","message":"User hTgPP3ADsSf-tKJSAAAD joined session 68c54afaf5fc63fd812f4dcf","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:13.976Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:15.986Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:17.004Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:18.031Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:19.050Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:20.065Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:21.089Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:22.113Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:22.341Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:22.343Z"}
+{"level":"info","message":"Client disconnected: hTgPP3ADsSf-tKJSAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:22.480Z"}
+{"level":"info","message":"User disconnected: hTgPP3ADsSf-tKJSAAAD","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:22.480Z"}
+{"level":"info","message":"Client connected: nyQ_L0VnaGKoafIoAAAF","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:22.492Z"}
+{"level":"info","message":"User connected: nyQ_L0VnaGKoafIoAAAF","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:22.492Z"}
+{"level":"info","message":"Client nyQ_L0VnaGKoafIoAAAF joined session room: 68c54afaf5fc63fd812f4dcf","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:22.495Z"}
+{"level":"info","message":"User nyQ_L0VnaGKoafIoAAAF joined session 68c54afaf5fc63fd812f4dcf","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:22.496Z"}
+{"level":"info","message":"Client disconnected: nyQ_L0VnaGKoafIoAAAF","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:30.534Z"}
+{"level":"info","message":"User disconnected: nyQ_L0VnaGKoafIoAAAF","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:30.534Z"}
+{"level":"info","message":"Client connected: dCe6sXM9hbHfhaiBAAAH","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:30.541Z"}
+{"level":"info","message":"User connected: dCe6sXM9hbHfhaiBAAAH","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:30.542Z"}
+{"level":"info","message":"Client dCe6sXM9hbHfhaiBAAAH joined session room: 68c54afaf5fc63fd812f4dcf","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:30.561Z"}
+{"level":"info","message":"User dCe6sXM9hbHfhaiBAAAH joined session 68c54afaf5fc63fd812f4dcf","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:30.562Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:32.603Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:33.625Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:34.645Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:35.665Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:36.681Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:37.705Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:38.719Z"}
+{"level":"info","message":"POST /api/transcribe/stream - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:38.791Z"}
+{"level":"info","message":"POST /api/transcribe/upload - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:38.794Z"}
+{"level":"info","message":"Client disconnected: dCe6sXM9hbHfhaiBAAAH","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:38.944Z"}
+{"level":"info","message":"User disconnected: dCe6sXM9hbHfhaiBAAAH","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:38.944Z"}
+{"level":"info","message":"Client connected: CJEUO1tlGywYJ-OyAAAJ","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:38.952Z"}
+{"level":"info","message":"User connected: CJEUO1tlGywYJ-OyAAAJ","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:38.952Z"}
+{"level":"info","message":"Client CJEUO1tlGywYJ-OyAAAJ joined session room: 68c54afaf5fc63fd812f4dcf","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:38.954Z"}
+{"level":"info","message":"User CJEUO1tlGywYJ-OyAAAJ joined session 68c54afaf5fc63fd812f4dcf","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:38.954Z"}
+{"level":"info","message":"POST /api/sessions/68c54afaf5fc63fd812f4dcf/questions - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:43.009Z"}
+{"level":"info","message":"PUT /api/transcribe/trans_1757760262406_j0lunkon1 - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:44:53.317Z"}
+{"level":"info","message":"PATCH /api/sessions/68c54afaf5fc63fd812f4dcf/end - ::1","service":"acko-mer-ai","timestamp":"2025-09-13T10:45:12.342Z"}
+{"level":"info","message":"Client disconnected: CJEUO1tlGywYJ-OyAAAJ","service":"acko-mer-ai","timestamp":"2025-09-13T10:45:12.498Z"}
+{"level":"info","message":"User disconnected: CJEUO1tlGywYJ-OyAAAJ","service":"acko-mer-ai","timestamp":"2025-09-13T10:45:12.498Z"}
+{"level":"info","message":"Server running on port 5000","service":"acko-mer-ai","timestamp":"2025-09-14T19:53:52.916Z"}
+{"level":"info","message":"Environment: development","service":"acko-mer-ai","timestamp":"2025-09-14T19:53:52.918Z"}
+{"level":"info","message":"Health check available at: http://localhost:5000/health","service":"acko-mer-ai","timestamp":"2025-09-14T19:53:52.918Z"}
+{"level":"info","message":"API endpoints available at: http://localhost:5000/api","service":"acko-mer-ai","timestamp":"2025-09-14T19:53:52.918Z"}
+{"level":"info","message":"Connected to MongoDB","service":"acko-mer-ai","timestamp":"2025-09-14T19:53:54.522Z"}
+{"level":"info","message":"Connected to Redis","service":"acko-mer-ai","timestamp":"2025-09-14T19:53:54.602Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-14T19:53:59.870Z"}
+{"level":"info","message":"GET /manifest.json - ::1","service":"acko-mer-ai","timestamp":"2025-09-14T19:53:59.876Z"}
+{"level":"info","message":"GET /api/sessions - ::1","service":"acko-mer-ai","timestamp":"2025-09-14T19:54:00.018Z"}
